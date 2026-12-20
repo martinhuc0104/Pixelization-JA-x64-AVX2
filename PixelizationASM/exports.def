@@ -1,0 +1,3 @@
+LIBRARY PixelizationASM
+EXPORTS
+    PixelizeBlockRangeASM
